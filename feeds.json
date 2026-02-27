@@ -1,0 +1,80 @@
+{
+  "feeds": [
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "industry"
+    },
+    {
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "category": "industry"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "category": "industry"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "category": "industry"
+    },
+    {
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/rss.xml",
+      "category": "lab"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "category": "lab"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "category": "lab"
+    },
+    {
+      "name": "arXiv CS.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "research"
+    },
+    {
+      "name": "arXiv CS.CL (NLP)",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "category": "research"
+    },
+    {
+      "name": "Papers With Code",
+      "url": "https://rsshub.app/paperswithcode/latest",
+      "category": "research"
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+machine+learning&points=50",
+      "category": "community"
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "url": "https://www.reddit.com/r/MachineLearning/top/.rss?t=day",
+      "category": "community"
+    },
+    {
+      "name": "机器之心",
+      "url": "https://www.jiqizhixin.com/rss",
+      "category": "chinese"
+    },
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/feed",
+      "category": "chinese"
+    }
+  ],
+  "output_dir": "./output",
+  "log_dir": "./logs",
+  "max_articles_per_feed": 10,
+  "max_articles_total": 50,
+  "digest_language": "chinese",
+  "anthropic_model": "claude-sonnet-4-6"
+}
